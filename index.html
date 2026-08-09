@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Resin Crafts – Handmade with Love</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Dancing+Script:wght@600&family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- TOP BAR -->
+    <div class="topbar">
+        <span>Handmade with love</span>
+        <span>Free delivery on orders above PKR 5000</span>
+        <div class="topbar-social">
+            <a href="#">&#xf09a;</a>
+            <a href="#">&#x1f4f7;</a>
+            <a href="#">♪</a>
+            <a href="#">&#x1f4cc;</a>
+        </div>
+    </div>
+
+    <!-- NAV -->
+    <nav>
+        <a class="logo" href="#">Resin♡<span>C R A F T S</span></a>
+        <ul class="nav-links">
+            <li><a href="#" class="active">Home</a></li>
+            <li><a href="#">Shop</a></li>
+            <li><a href="#">Custom Orders</a></li>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+        <div class="nav-icons">
+            <span title="Search">🔍</span>
+            <span title="Account">👤</span>
+            <span title="Wishlist">🤍</span>
+            <span title="Cart" style="position:relative">🛒<span class="cart-count" id="cartCount">2</span></span>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero-text">
+            <div class="hero-eyebrow">Handmade with love</div>
+            <h1 class="hero-title">Unique Resin Creations</h1>
+            <p class="hero-subtitle">Made Just For You ♡</p>
+            <p class="hero-desc">Discover beautifully handcrafted resin products made with love and creativity.</p>
+            <button class="btn-pink" onclick="scrollToProducts()">Shop Now →</button>
+            <div class="hero-dots">
+                <span class="active"></span><span></span><span></span>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="hero-placeholder">🌸</div>
+        </div>
+    </section>
+
+    <!-- FEATURES -->
+    <div class="features" style="margin-top:30px;">
+        <div class="feature-item">
+            <div class="feature-icon">🤲</div>
+            <div>
+                <div class="feature-title">Handmade</div>
+                <div class="feature-desc">Each piece is made with love</div>
+            </div>
+        </div>
+        <div class="feature-item">
+            <div class="feature-icon">🌿</div>
+            <div>
+                <div class="feature-title">High Quality</div>
+                <div class="feature-desc">We use premium materials</div>
+            </div>
+        </div>
+        <div class="feature-item">
+            <div class="feature-icon">🚚</div>
+            <div>
+                <div class="feature-title">Fast Delivery</div>
+                <div class="feature-desc">Safe & quick delivery</div>
+            </div>
+        </div>
+        <div class="feature-item">
+            <div class="feature-icon">🎁</div>
+            <div>
+                <div class="feature-title">Custom Orders</div>
+                <div class="feature-desc">We create your unique ideas</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- CATEGORIES -->
+    <section class="categories">
+        <div class="section-header">
+            <h2>Shop by Category</h2>
+            <div class="pink-heart">♥</div>
+        </div>
+        <div class="categories-grid">
+            <div class="category-item">
+                <div class="category-circle">🔑</div>
+                <span class="category-label">Keychains</span>
+            </div>
+            <div class="category-item">
+                <div class="category-circle">☕</div>
+                <span class="category-label">Coasters</span>
+            </div>
+            <div class="category-item">
+                <div class="category-circle">🍱</div>
+                <span class="category-label">Trays</span>
+            </div>
+            <div class="category-item">
+                <div class="category-circle">💎</div>
+                <span class="category-label">Jewelry</span>
+            </div>
+            <div class="category-item">
+                <div class="category-circle">✨</div>
+                <span class="category-label">Accessories</span>
+            </div>
+            <div class="category-item">
+                <div class="category-circle">🏠</div>
+                <span class="category-label">Home Decor</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRODUCTS -->
+    <section class="products" id="products">
+        <div class="section-header">
+            <h2>Featured Products</h2>
+            <div class="pink-heart">♥</div>
+        </div>
+        <div class="products-grid">
+            <div class="product-card">
+                <div class="product-img">🌸<button class="wishlist-btn" onclick="toggleWish(this)">🤍</button></div>
+                <div class="product-info">
+                    <div class="product-name">Floral Resin Keychain</div>
+                    <div class="product-price">PKR 850</div>
+                    <button class="btn-outline" onclick="addToCart(this)">Add to Cart 🛒</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-img">🌷<button class="wishlist-btn" onclick="toggleWish(this)">🤍</button></div>
+                <div class="product-info">
+                    <div class="product-name">Resin Coaster Set (4pcs)</div>
+                    <div class="product-price">PKR 1,650</div>
+                    <button class="btn-outline" onclick="addToCart(this)">Add to Cart 🛒</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-img">🌼<button class="wishlist-btn" onclick="toggleWish(this)">🤍</button></div>
+                <div class="product-info">
+                    <div class="product-name">Personalized Name Plate</div>
+                    <div class="product-price">PKR 2,200</div>
+                    <button class="btn-outline" onclick="addToCart(this)">Add to Cart 🛒</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-img">💐<button class="wishlist-btn" onclick="toggleWish(this)">🤍</button></div>
+                <div class="product-info">
+                    <div class="product-name">Resin Jewelry Pendant</div>
+                    <div class="product-price">PKR 950</div>
+                    <button class="btn-outline" onclick="addToCart(this)">Add to Cart 🛒</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-img">🖌️<button class="wishlist-btn" onclick="toggleWish(this)">🤍</button></div>
+                <div class="product-info">
+                    <div class="product-name">Makeup Brush Holder</div>
+                    <div class="product-price">PKR 1,800</div>
+                    <button class="btn-outline" onclick="addToCart(this)">Add to Cart 🛒</button>
+                </div>
+            </div>
+        </div>
+        <div class="view-all-wrap">
+            <button class="btn-pink" style="margin-top:10px;">View All Products →</button>
+        </div>
+    </section>
+
+    <!-- CUSTOM ORDERS -->
+    <section class="custom-orders">
+        <div class="custom-text">
+            <h3>Custom Orders ♡</h3>
+            <h4>Have an idea in mind?</h4>
+            <p>We love bringing your ideas to life.</p>
+            <button class="btn-pink">Place Custom Order →</button>
+        </div>
+        <div class="custom-images">
+            <div class="custom-img-box">🌸</div>
+            <div class="custom-img-box big">⏰</div>
+            <div class="custom-img-box">🔑</div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a class="logo" href="#">Resin♡<span>C R A F T S</span></a>
+                <p>We create handmade resin products to make your everyday special.</p>
+                <div class="footer-socials">
+                    <a href="#">📘</a>
+                    <a href="#">📷</a>
+                    <a href="#">♪</a>
+                    <a href="#">📌</a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h5>Quick Links</h5>
+                <a href="#">Home</a>
+                <a href="#">Shop</a>
+                <a href="#">Custom Orders</a>
+                <a href="#">About Us</a>
+                <a href="#">Contact</a>
+            </div>
+            <div class="footer-col">
+                <h5>Customer Service</h5>
+                <a href="#">My Orders</a>
+                <a href="#">Wishlist</a>
+                <a href="#">Shipping & Delivery</a>
+                <a href="#">Returns & Refunds</a>
+                <a href="#">FAQs</a>
+            </div>
+            <div class="footer-col">
+                <h5>Subscribe to our newsletter</h5>
+                <p style="font-size:13px;color:var(--text-soft);margin-bottom:12px;line-height:1.6;">Get updates on new
+                    collections and exclusive offers.</p>
+                <div class="newsletter-form">
+                    <input type="email" placeholder="Enter your email" />
+                    <button onclick="subscribe()">Subscribe</button>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">© 2024 Resin Crafts. All Rights Reserved.</div>
+    </footer>
+
+    <!-- TOAST -->
+    <div class="toast" id="toast"></div>
+
+    <script src="index.js"></script>
+</body>
+
+</html>
